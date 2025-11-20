@@ -81,7 +81,7 @@ This project is a classic "Dynamic Web Project" and is best run using an IDE lik
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/srivishnu1644/Detection-of-suicide-related-posts.git](https://github.com/srivishnu1644/Detection-of-suicide-related-posts.git)
+    git clone [https://github.com/ChanduTalari/Detection-of-suicide-related-posts.git](https://github.com/ChanduTalari/Detection-of-suicide-related-posts.git)
     ```
 2.  **Database Setup:**
     * You must have a MySQL database running.
